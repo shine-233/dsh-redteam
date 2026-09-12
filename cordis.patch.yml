@@ -36,3 +36,13 @@
 - insert:
     - id: redteam-preset-root
       name: 'dsh-redteam/preset-root'
+
+# 0.1.5 client-modules materialization: the scanner only recognizes BARE
+# package-root loader rows (subpath rows are permanently classified
+# "not a client row"), so the ./client face above never reached the web boot
+# graph and the 红队 view tab never appeared. This no-op root row (lib/index.js
+# apply() is intentionally empty) gives the scanner a resolvable root name; it
+# carries no runtime behavior beyond making dsh-redteam/client.js servable.
+- insert:
+    - id: redteam-web-root
+      name: 'dsh-redteam'
