@@ -1,0 +1,11 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "paths": {
+      "@deepseek-ai/dsh-session-projection": ["./types/host/session-projection.d.ts"],
+      "@deepseek-ai/dsh-session-projection/types": ["./types/host/session-projection-types.d.ts"],
+      "@deepseek-ai/dsh-client-ui-conversation/client": ["./types/host/dsh-client-ui-conversation.d.ts"]
+    }
+  },
+  "include": ["src/**/*.ts", "src/**/*.tsx", "types/host/session-projection*.d.ts", "types/host/dsh-client-ui-conversation.d.ts"]
+}
