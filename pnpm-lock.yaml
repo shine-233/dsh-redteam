@@ -4,6 +4,9 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+overrides:
+  '@deepseek-ai/dsh-client-ui-conversation': link:C:/Users/Zz/Documents/projects/_local-managed-20260906/deepseek-harness/packages/client/ui-conversation
+
 importers:
 
   .:

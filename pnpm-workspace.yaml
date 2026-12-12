@@ -1,0 +1,6 @@
+allowBuilds:
+  esbuild: true
+
+# 0.1.5 client 面类型对齐：ui-conversation 链到本地 0.1.5-rc.2 源码树
+overrides:
+  '@deepseek-ai/dsh-client-ui-conversation': 'link:C:/Users/Zz/Documents/projects/_local-managed-20260906/deepseek-harness/packages/client/ui-conversation'
